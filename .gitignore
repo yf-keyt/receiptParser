@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+__pycache__/
+*.py[cod]
+*.xcodeproj
+*.xcworkspace
+*.log
+bin/
+output/
+tmp/
